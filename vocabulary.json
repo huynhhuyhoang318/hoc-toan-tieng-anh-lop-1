@@ -1,0 +1,628 @@
+{
+  "Compare": {
+    "big": {
+      "word": "Big",
+      "phoneme": "/bɪɡ/",
+      "word_audio": "Audio/Compare/big.mp3",
+      "sentence": "An elephant is big a mouse is small",
+      "sentence_audio": "Audio/Sentence/an elephant is big a mouse is small.mp3"
+    },
+    "equal": {
+      "word": "Equal",
+      "phoneme": "/ˈiːkwəl/",
+      "word_audio": "Audio/Compare/equal.mp3",
+      "sentence": "A square has four equal sides",
+      "sentence_audio": "Audio/Sentence/a square has four equal sides.mp3"
+    },
+    "heavy": {
+      "word": "Heavy",
+      "phoneme": "/ˈhevi/",
+      "word_audio": "Audio/Compare/heavy.mp3",
+      "sentence": "Rice weighs ten kg sugar weighs two kg which is heavier",
+      "sentence_audio": "Audio/Question/rice weighs 10 kg sugar weighs 2 kg which is heavier.mp3"
+    },
+    "less than": {
+      "word": "Less than",
+      "phoneme": "/les ðæn/",
+      "word_audio": "Audio/Compare/less than.mp3",
+      "sentence": "Nine is less than twelve",
+      "sentence_audio": "Audio/Sentence/nine is less than twelve.mp3"
+    },
+    "light": {
+      "word": "Light",
+      "phoneme": "/laɪt/",
+      "word_audio": "Audio/Compare/light.mp3",
+      "sentence": null,
+      "sentence_audio": null
+    },
+    "long": {
+      "word": "Long",
+      "phoneme": "/lɒŋ/",
+      "word_audio": "Audio/Compare/long.mp3",
+      "sentence": "This ruler is long that pencil is short",
+      "sentence_audio": "Audio/Sentence/this ruler is long that pencil is short.mp3"
+    },
+    "more than": {
+      "word": "More than",
+      "phoneme": "/mɔː(r) ðæn/",
+      "word_audio": "Audio/Compare/more than.mp3",
+      "sentence": "Twenty is more than fifteen",
+      "sentence_audio": "Audio/Sentence/twenty is more than fifteen.mp3"
+    },
+    "short": {
+      "word": "Short",
+      "phoneme": "/ʃɔːt/",
+      "word_audio": "Audio/Compare/short.mp3",
+      "sentence": "This ruler is long that pencil is short",
+      "sentence_audio": "Audio/Sentence/this ruler is long that pencil is short.mp3"
+    },
+    "small": {
+      "word": "Small",
+      "phoneme": "/smɔːl/",
+      "word_audio": "Audio/Compare/small.mp3",
+      "sentence": "An elephant is big a mouse is small",
+      "sentence_audio": "Audio/Sentence/an elephant is big a mouse is small.mp3"
+    },
+    "tall": {
+      "word": "Tall",
+      "phoneme": "/tɔːl/",
+      "word_audio": "Audio/Compare/tall.mp3",
+      "sentence": "Peter is one hundred and forty cm victor is one hundred and thirty-five cm who is taller",
+      "sentence_audio": "Audio/Question/peter is 140 cm victor is 135 cm who is taller.mp3"
+    }
+  },
+  "Measure": {
+    "day": {
+      "word": "Day",
+      "phoneme": "/deɪ/",
+      "word_audio": "Audio/Measure/day.mp3",
+      "sentence": "There are twenty four hours in a day",
+      "sentence_audio": "Audio/Sentence/there are twenty four hours in a day.mp3"
+    },
+    "hour": {
+      "word": "Hour",
+      "phoneme": "/ˈaʊə(r)/",
+      "word_audio": "Audio/Measure/hour.mp3",
+      "sentence": "How many minutes are in one hour",
+      "sentence_audio": "Audio/Question/how many minutes are in one hour.mp3"
+    },
+    "minute": {
+      "word": "Minute",
+      "phoneme": "/ˈmɪnɪt/",
+      "word_audio": "Audio/Measure/minute.mp3",
+      "sentence": "There are sixty seconds in one minute",
+      "sentence_audio": "Audio/Sentence/there are sixty seconds in one minute.mp3"
+    },
+    "month": {
+      "word": "Month",
+      "phoneme": "/mʌnθ/",
+      "word_audio": "Audio/Measure/month.mp3",
+      "sentence": "There are twelve months in a year",
+      "sentence_audio": "Audio/Sentence/there are twelve months in a year.mp3"
+    },
+    "second": {
+      "word": "Second",
+      "phoneme": "/ˈsekənd/",
+      "word_audio": "Audio/Measure/second.mp3",
+      "sentence": "There are sixty seconds in one minute",
+      "sentence_audio": "Audio/Sentence/there are sixty seconds in one minute.mp3"
+    },
+    "week": {
+      "word": "Week",
+      "phoneme": "/wiːk/",
+      "word_audio": "Audio/Measure/week.mp3",
+      "sentence": "There are seven days in a week",
+      "sentence_audio": "Audio/Sentence/there are seven days in a week.mp3"
+    },
+    "year": {
+      "word": "Year",
+      "phoneme": "/jɪə(r)/",
+      "word_audio": "Audio/Measure/year.mp3",
+      "sentence": "There are twelve months in a year",
+      "sentence_audio": "Audio/Sentence/there are twelve months in a year.mp3"
+    }
+  },
+  "Number": {
+    "one": {
+      "word": "One",
+      "phoneme": "/wʌn/",
+      "word_audio": "Audio/Number/one.mp3",
+      "sentence": "One plus one equals two",
+      "sentence_audio": "Audio/Sentence/one plus one equals two.mp3"
+    },
+    "two": {
+      "word": "Two",
+      "phoneme": "/tuː/",
+      "word_audio": "Audio/Number/two.mp3",
+      "sentence": "One plus one equals two",
+      "sentence_audio": "Audio/Sentence/one plus one equals two.mp3"
+    },
+    "three": {
+      "word": "Three",
+      "phoneme": "/θriː/",
+      "word_audio": "Audio/Number/three.mp3",
+      "sentence": "The sum of three and four is seven",
+      "sentence_audio": "Audio/Sentence/the sum of three and four is seven.mp3"
+    },
+    "four": {
+      "word": "Four",
+      "phoneme": "/fɔː(r)/",
+      "word_audio": "Audio/Number/four.mp3",
+      "sentence": "The sum of three and four is seven",
+      "sentence_audio": "Audio/Sentence/the sum of three and four is seven.mp3"
+    },
+    "five": {
+      "word": "Five",
+      "phoneme": "/faɪv/",
+      "word_audio": "Audio/Number/five.mp3",
+      "sentence": "Five plus five equals ten",
+      "sentence_audio": "Audio/Sentence/five plus five equals ten.mp3"
+    },
+    "six": {
+      "word": "Six",
+      "phoneme": "/sɪks/",
+      "word_audio": "Audio/Number/six.mp3",
+      "sentence": "Two four and six are even numbers",
+      "sentence_audio": "Audio/Sentence/two four and six are even numbers.mp3"
+    },
+    "seven": {
+      "word": "Seven",
+      "phoneme": "/ˈsevn/",
+      "word_audio": "Audio/Number/seven.mp3",
+      "sentence": "Ten minus three equals seven",
+      "sentence_audio": "Audio/Sentence/ten minus three equals seven.mp3"
+    },
+    "eight": {
+      "word": "Eight",
+      "phoneme": "/eɪt/",
+      "word_audio": "Audio/Number/eight.mp3",
+      "sentence": null,
+      "sentence_audio": null
+    },
+    "nine": {
+      "word": "Nine",
+      "phoneme": "/naɪn/",
+      "word_audio": "Audio/Number/nine.mp3",
+      "sentence": "Nine is before ten",
+      "sentence_audio": "Audio/Sentence/nine is before ten.mp3"
+    },
+    "ten": {
+      "word": "Ten",
+      "phoneme": "/ten/",
+      "word_audio": "Audio/Number/ten.mp3",
+      "sentence": "Let’s count from one to ten",
+      "sentence_audio": "Audio/Sentence/let’s count from one to ten.mp3"
+    },
+    "eleven": {
+      "word": "Eleven",
+      "phoneme": "/ɪˈlevn/",
+      "word_audio": "Audio/Number/eleven.mp3",
+      "sentence": "Twelve is after eleven",
+      "sentence_audio": "Audio/Sentence/twelve is after eleven.mp3"
+    },
+    "twelve": {
+      "word": "Twelve",
+      "phoneme": "/twelv/",
+      "word_audio": "Audio/Number/twelve.mp3",
+      "sentence": "Twelve is after eleven",
+      "sentence_audio": "Audio/Sentence/twelve is after eleven.mp3"
+    },
+    "thirteen": {
+      "word": "Thirteen",
+      "phoneme": "/ˌθɜːˈtiːn/",
+      "word_audio": "Audio/Number/thirteen.mp3",
+      "sentence": null,
+      "sentence_audio": null
+    },
+    "fourteen": {
+      "word": "Fourteen",
+      "phoneme": "/ˌfɔːˈtiːn/",
+      "word_audio": "Audio/Number/fourteen.mp3",
+      "sentence": null,
+      "sentence_audio": null
+    },
+    "fifteen": {
+      "word": "Fifteen",
+      "phoneme": "/ˌfɪfˈtiːn/",
+      "word_audio": "Audio/Number/fifteen.mp3",
+      "sentence": "Fifteen is an odd number",
+      "sentence_audio": "Audio/Sentence/fifteen is an odd number.mp3"
+    },
+    "sixteen": {
+      "word": "Sixteen",
+      "phoneme": "/ˌsɪksˈtiːn/",
+      "word_audio": "Audio/Number/sixteen.mp3",
+      "sentence": null,
+      "sentence_audio": null
+    },
+    "seventeen": {
+      "word": "Seventeen",
+      "phoneme": "/ˌsevnˈtiːn/",
+      "word_audio": "Audio/Number/seventeen.mp3",
+      "sentence": null,
+      "sentence_audio": null
+    },
+    "eighteen": {
+      "word": "Eighteen",
+      "phoneme": "/ˌeɪˈtiːn/",
+      "word_audio": "Audio/Number/eighteen.mp3",
+      "sentence": null,
+      "sentence_audio": null
+    },
+    "nineteen": {
+      "word": "Nineteen",
+      "phoneme": "/ˌnaɪnˈtiːn/",
+      "word_audio": "Audio/Number/nineteen.mp3",
+      "sentence": null,
+      "sentence_audio": null
+    },
+    "twenty": {
+      "word": "Twenty",
+      "phoneme": "/ˈtwenti/",
+      "word_audio": "Audio/Number/twenty.mp3",
+      "sentence": "Twenty is more than fifteen",
+      "sentence_audio": "Audio/Sentence/twenty is more than fifteen.mp3"
+    },
+    "twenty one": {
+      "word": "Twenty one",
+      "phoneme": "/ˈtwenti wʌn/",
+      "word_audio": "Audio/Number/twenty one.mp3",
+      "sentence": null,
+      "sentence_audio": null
+    },
+    "twenty two": {
+      "word": "Twenty two",
+      "phoneme": "/ˈtwenti tuː/",
+      "word_audio": "Audio/Number/twenty two.mp3",
+      "sentence": null,
+      "sentence_audio": null
+    },
+    "twenty three": {
+      "word": "Twenty three",
+      "phoneme": "/ˈtwenti θriː/",
+      "word_audio": "Audio/Number/twenty three.mp3",
+      "sentence": null,
+      "sentence_audio": null
+    },
+    "twenty-four": {
+      "word": "Twenty-four",
+      "phoneme": "/ˈtwenti fɔː(r)/",
+      "word_audio": "Audio/Number/twenty-four.mp3",
+      "sentence": "There are twenty four hours in a day",
+      "sentence_audio": "Audio/Sentence/there are twenty four hours in a day.mp3"
+    },
+    "twenty-five": {
+      "word": "Twenty-five",
+      "phoneme": "/ˈtwenti faɪv/",
+      "word_audio": "Audio/Number/twenty-five.mp3",
+      "sentence": null,
+      "sentence_audio": null
+    },
+    "twenty-six": {
+      "word": "Twenty-six",
+      "phoneme": "/ˈtwenti sɪks/",
+      "word_audio": "Audio/Number/twenty-six.mp3",
+      "sentence": null,
+      "sentence_audio": null
+    },
+    "twenty-seven": {
+      "word": "Twenty-seven",
+      "phoneme": "/ˈtwenti ˈsevn/",
+      "word_audio": "Audio/Number/twenty-seven.mp3",
+      "sentence": null,
+      "sentence_audio": null
+    },
+    "twenty-eight": {
+      "word": "Twenty-eight",
+      "phoneme": "/ˈtwenti eɪt/",
+      "word_audio": "Audio/Number/twenty-eight.mp3",
+      "sentence": null,
+      "sentence_audio": null
+    },
+    "twenty-nine": {
+      "word": "Twenty-nine",
+      "phoneme": "/ˈtwenti naɪn/",
+      "word_audio": "Audio/Number/twenty-nine.mp3",
+      "sentence": null,
+      "sentence_audio": null
+    },
+    "thirty": {
+      "word": "Thirty",
+      "phoneme": "/ˈθɜːti/",
+      "word_audio": "Audio/Number/thirty.mp3",
+      "sentence": "The number thirty has three tens",
+      "sentence_audio": "Audio/Sentence/the number thirty has three tens.mp3"
+    },
+    "forty": {
+      "word": "Forty",
+      "phoneme": "/ˈfɔːti/",
+      "word_audio": "Audio/Number/forty.mp3",
+      "sentence": "How many tens does forty have",
+      "sentence_audio": "Audio/Question/how many tens does forty have.mp3"
+    },
+    "fifty": {
+      "word": "Fifty",
+      "phoneme": "/ˈfɪfti/",
+      "word_audio": "Audio/Number/fifty.mp3",
+      "sentence": null,
+      "sentence_audio": null
+    },
+    "sixty": {
+      "word": "Sixty",
+      "phoneme": "/ˈsɪksti/",
+      "word_audio": "Audio/Number/sixty.mp3",
+      "sentence": "There are sixty seconds in one minute",
+      "sentence_audio": "Audio/Sentence/there are sixty seconds in one minute.mp3"
+    },
+    "seventy": {
+      "word": "Seventy",
+      "phoneme": "/ˈsevnti/",
+      "word_audio": "Audio/Number/seventy.mp3",
+      "sentence": null,
+      "sentence_audio": null
+    },
+    "eighty": {
+      "word": "Eighty",
+      "phoneme": "/ˈeɪti/",
+      "word_audio": "Audio/Number/eighty.mp3",
+      "sentence": null,
+      "sentence_audio": null
+    },
+    "ninety": {
+      "word": "Ninety",
+      "phoneme": "/ˈnaɪnti/",
+      "word_audio": "Audio/Number/ninety.mp3",
+      "sentence": null,
+      "sentence_audio": null
+    },
+    "one hundred": {
+      "word": "One hundred",
+      "phoneme": "/wʌn ˈhʌndrəd/",
+      "word_audio": "Audio/Number/one hundred.mp3",
+      "sentence": "How many digits does one hundred have",
+      "sentence_audio": "Audio/Question/how many digits does one hundred have.mp3"
+    },
+    "one hundred and one": {
+      "word": "One hundred and one",
+      "phoneme": "/wʌn ˈhʌndrəd ənd wʌn/",
+      "word_audio": "Audio/Number/one hundred and one.mp3",
+      "sentence": null,
+      "sentence_audio": null
+    },
+    "one hundred and two": {
+      "word": "One hundred and two",
+      "phoneme": "/wʌn ˈhʌndrəd ənd tuː/",
+      "word_audio": "Audio/Number/one hundred and two.mp3",
+      "sentence": null,
+      "sentence_audio": null
+    },
+    "one hundred and ten": {
+      "word": "One hundred and ten",
+      "phoneme": "/wʌn ˈhʌndrəd ənd ten/",
+      "word_audio": "Audio/Number/one hundred and ten.mp3",
+      "sentence": null,
+      "sentence_audio": null
+    }
+  },
+  "Shape": {
+    "above": {
+      "word": "Above",
+      "phoneme": "/əˈbʌv/",
+      "word_audio": "Audio/Shape/above.mp3",
+      "sentence": "The lamp is above the table",
+      "sentence_audio": "Audio/Sentence/the lamp is above the table.mp3"
+    },
+    "below": {
+      "word": "Below",
+      "phoneme": "/bɪˈləʊ/",
+      "word_audio": "Audio/Shape/below.mp3",
+      "sentence": null,
+      "sentence_audio": null
+    },
+    "between": {
+      "word": "Between",
+      "phoneme": "/bɪˈtwiːn/",
+      "word_audio": "Audio/Shape/between.mp3",
+      "sentence": "Ten is between nine and eleven",
+      "sentence_audio": "Audio/Sentence/ten is between nine and eleven.mp3"
+    },
+    "circle": {
+      "word": "Circle",
+      "phoneme": "/ˈsɜːkl/",
+      "word_audio": "Audio/Shape/circle.mp3",
+      "sentence": "A clock face is a circle",
+      "sentence_audio": "Audio/Sentence/a clock face is a circle.mp3"
+    },
+    "corner": {
+      "word": "Corner",
+      "phoneme": "/ˈkɔːnə(r)/",
+      "word_audio": "Audio/Shape/corner.mp3",
+      "sentence": "A rectangle has four corners and four sides",
+      "sentence_audio": "Audio/Sentence/a rectangle has four corners and four sides.mp3"
+    },
+    "height": {
+      "word": "Height",
+      "phoneme": "/haɪt/",
+      "word_audio": "Audio/Shape/height.mp3",
+      "sentence": null,
+      "sentence_audio": null
+    },
+    "left": {
+      "word": "Left",
+      "phoneme": "/left/",
+      "word_audio": "Audio/Shape/left.mp3",
+      "sentence": null,
+      "sentence_audio": null
+    },
+    "length": {
+      "word": "Length",
+      "phoneme": "/leŋθ/",
+      "word_audio": "Audio/Shape/length.mp3",
+      "sentence": null,
+      "sentence_audio": null
+    },
+    "rectangle": {
+      "word": "Rectangle",
+      "phoneme": "/ˈrektæŋɡl/",
+      "word_audio": "Audio/Shape/rectangle.mp3",
+      "sentence": "A rectangle has four corners and four sides",
+      "sentence_audio": "Audio/Sentence/a rectangle has four corners and four sides.mp3"
+    },
+    "right": {
+      "word": "Right",
+      "phoneme": "/raɪt/",
+      "word_audio": "Audio/Shape/right.mp3",
+      "sentence": null,
+      "sentence_audio": null
+    },
+    "side": {
+      "word": "Side",
+      "phoneme": "/saɪd/",
+      "word_audio": "Audio/Shape/side.mp3",
+      "sentence": "A square has four equal sides",
+      "sentence_audio": "Audio/Sentence/a square has four equal sides.mp3"
+    },
+    "square": {
+      "word": "Square",
+      "phoneme": "/skweə(r)/",
+      "word_audio": "Audio/Shape/square.mp3",
+      "sentence": "A square has four equal sides",
+      "sentence_audio": "Audio/Sentence/a square has four equal sides.mp3"
+    },
+    "star": {
+      "word": "Star",
+      "phoneme": "/stɑː(r)/",
+      "word_audio": "Audio/Shape/star.mp3",
+      "sentence": "Count the stars",
+      "sentence_audio": "Audio/Sentence/count the stars.mp3"
+    },
+    "triangle": {
+      "word": "Triangle",
+      "phoneme": "/ˈtraɪæŋɡl/",
+      "word_audio": "Audio/Shape/triangle.mp3",
+      "sentence": "A triangle has three sides and three corners",
+      "sentence_audio": "Audio/Sentence/a triangle has three sides and three corners.mp3"
+    },
+    "weight": {
+      "word": "Weight",
+      "phoneme": "/weɪt/",
+      "word_audio": "Audio/Shape/weight.mp3",
+      "sentence": "The weight of this watermelon is three kg",
+      "sentence_audio": "Audio/Sentence/the weight of this watermelon is 3 kg.mp3"
+    }
+  },
+  "Vocabulary": {
+    "add": {
+      "word": "Add",
+      "phoneme": "/æd/",
+      "word_audio": "Audio/Vocabulary/add.mp3",
+      "sentence": "If you add five to ten you get fifteen",
+      "sentence_audio": "Audio/Sentence/if you add five to ten you get fifteen.mp3"
+    },
+    "count": {
+      "word": "Count",
+      "phoneme": "/kaʊnt/",
+      "word_audio": "Audio/Vocabulary/count.mp3",
+      "sentence": "Let’s count from one to ten",
+      "sentence_audio": "Audio/Sentence/let’s count from one to ten.mp3"
+    },
+    "difference": {
+      "word": "Difference",
+      "phoneme": "/ˈdɪfrəns/",
+      "word_audio": "Audio/Vocabulary/difference.mp3",
+      "sentence": "The difference between twenty and eight is twelve",
+      "sentence_audio": "Audio/Sentence/the difference between 20 and 8 is 12.mp3"
+    },
+    "digit": {
+      "word": "Digit",
+      "phoneme": "/ˈdɪdʒɪt/",
+      "word_audio": "Audio/Vocabulary/digit.mp3",
+      "sentence": "In twenty-four digit four is in the ones place",
+      "sentence_audio": "Audio/Sentence/in 24 digit 4 is in the ones place.mp3"
+    },
+    "even": {
+      "word": "Even",
+      "phoneme": "/ˈiːvn/",
+      "word_audio": "Audio/Vocabulary/even.mp3",
+      "sentence": "Two four and six are even numbers",
+      "sentence_audio": "Audio/Sentence/two four and six are even numbers.mp3"
+    },
+    "even number": {
+      "word": "Even number",
+      "phoneme": "/ˈiːvn ˈnʌmbə(r)/",
+      "word_audio": "Audio/Vocabulary/even number.mp3",
+      "sentence": "Two four and six are even numbers",
+      "sentence_audio": "Audio/Sentence/two four and six are even numbers.mp3"
+    },
+    "minus": {
+      "word": "Minus",
+      "phoneme": "/ˈmaɪnəs/",
+      "word_audio": "Audio/Vocabulary/minus.mp3",
+      "sentence": "Ten minus three equals seven",
+      "sentence_audio": "Audio/Sentence/ten minus three equals seven.mp3"
+    },
+    "odd": {
+      "word": "Odd",
+      "phoneme": "/ɒd/",
+      "word_audio": "Audio/Vocabulary/odd.mp3",
+      "sentence": "Fifteen is an odd number",
+      "sentence_audio": "Audio/Sentence/fifteen is an odd number.mp3"
+    },
+    "odd number": {
+      "word": "Odd number",
+      "phoneme": "/ɒd ˈnʌmbə(r)/",
+      "word_audio": "Audio/Vocabulary/odd number.mp3",
+      "sentence": "Fifteen is an odd number",
+      "sentence_audio": "Audio/Sentence/fifteen is an odd number.mp3"
+    },
+    "ones": {
+      "word": "Ones",
+      "phoneme": "/wʌnz/",
+      "word_audio": "Audio/Vocabulary/ones.mp3",
+      "sentence": "In twenty-four digit four is in the ones place",
+      "sentence_audio": "Audio/Sentence/in 24 digit 4 is in the ones place.mp3"
+    },
+    "plus": {
+      "word": "Plus",
+      "phoneme": "/plʌs/",
+      "word_audio": "Audio/Vocabulary/plus.mp3",
+      "sentence": "Five plus five equals ten",
+      "sentence_audio": "Audio/Sentence/five plus five equals ten.mp3"
+    },
+    "sequence": {
+      "word": "Sequence",
+      "phoneme": "/ˈsiːkwəns/",
+      "word_audio": "Audio/Vocabulary/sequence.mp3",
+      "sentence": "Find the missing number in the sequence",
+      "sentence_audio": "Audio/Question/find the missing number in the sequence.mp3"
+    },
+    "subtract": {
+      "word": "Subtract",
+      "phoneme": "/səbˈtrækt/",
+      "word_audio": "Audio/Vocabulary/subtract.mp3",
+      "sentence": "Subtract four from nine to get five",
+      "sentence_audio": "Audio/Sentence/subtract four from nine to get five.mp3"
+    },
+    "sum": {
+      "word": "Sum",
+      "phoneme": "/sʌm/",
+      "word_audio": "Audio/Vocabulary/sum.mp3",
+      "sentence": "The sum of three and four is seven",
+      "sentence_audio": "Audio/Sentence/the sum of three and four is seven.mp3"
+    },
+    "tens": {
+      "word": "Tens",
+      "phoneme": "/tenz/",
+      "word_audio": "Audio/Vocabulary/tens.mp3",
+      "sentence": "The number thirty has three tens",
+      "sentence_audio": "Audio/Sentence/the number thirty has three tens.mp3"
+    },
+    "total": {
+      "word": "Total",
+      "phoneme": "/ˈtəʊtl/",
+      "word_audio": "Audio/Vocabulary/total.mp3",
+      "sentence": "What is the total of ten twenty and thirty",
+      "sentence_audio": "Audio/Question/what is the total of 10 20 and 30.mp3"
+    }
+  }
+}
