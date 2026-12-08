@@ -5,70 +5,80 @@
       "phoneme": "/bɪɡ/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Compare/big.mp3",
       "sentence": "An elephant is big a mouse is small",
-      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/an%20elephant%20is%20big%20a%20mouse%20is%20small.mp3"
+      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/an%20elephant%20is%20big%20a%20mouse%20is%20small.mp3",
+      "image_url": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f418.svg"
     },
     "equal": {
       "word": "Equal",
       "phoneme": "/ˈiːkwəl/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Compare/equal.mp3",
       "sentence": "A square has four equal sides",
-      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/a%20square%20has%20four%20equal%20sides.mp3"
+      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/a%20square%20has%20four%20equal%20sides.mp3",
+      "image_url": "https://api.iconify.design/fluent-emoji/heavy-equals-sign.svg"
     },
     "heavy": {
       "word": "Heavy",
       "phoneme": "/ˈhevi/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Compare/heavy.mp3",
       "sentence": "Rice weighs ten kg sugar weighs two kg which is heavier",
-      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Question/rice%20weighs%2010%20kg%20sugar%20weighs%202%20kg%20which%20is%20heavier.mp3"
+      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Question/rice%20weighs%2010%20kg%20sugar%20weighs%202%20kg%20which%20is%20heavier.mp3",
+      "image_url": "https://api.iconify.design/fluent-emoji/balance-scale.svg"
     },
     "less than": {
       "word": "Less than",
       "phoneme": "/les ðæn/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Compare/less%20than.mp3",
       "sentence": "Nine is less than twelve",
-      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/nine%20is%20less%20than%20twelve.mp3"
+      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/nine%20is%20less%20than%20twelve.mp3",
+      "image_url": "https://api.iconify.design/tabler/math-lower.svg?color=%23e11d48"
     },
     "light": {
       "word": "Light",
       "phoneme": "/laɪt/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Compare/light.mp3",
       "sentence": null,
-      "sentence_audio": null
+      "sentence_audio": null,
+      "image_url": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1fab6.svg"
     },
     "long": {
       "word": "Long",
       "phoneme": "/lɒŋ/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Compare/long.mp3",
       "sentence": "This ruler is long that pencil is short",
-      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/this%20ruler%20is%20long%20that%20pencil%20is%20short.mp3"
+      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/this%20ruler%20is%20long%20that%20pencil%20is%20short.mp3",
+      "image_url": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f4cf.svg"
     },
     "more than": {
       "word": "More than",
       "phoneme": "/mɔː(r) ðæn/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Compare/more%20than.mp3",
       "sentence": "Twenty is more than fifteen",
-      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/twenty%20is%20more%20than%20fifteen.mp3"
+      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/twenty%20is%20more%20than%20fifteen.mp3",
+      "image_url": "https://api.iconify.design/tabler/math-greater.svg?color=%2316a34a"
     },
     "short": {
       "word": "Short",
       "phoneme": "/ʃɔːt/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Compare/short.mp3",
       "sentence": "This ruler is long that pencil is short",
-      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/this%20ruler%20is%20long%20that%20pencil%20is%20short.mp3"
+      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/this%20ruler%20is%20long%20that%20pencil%20is%20short.mp3",
+      "image_url": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/270f.svg"
     },
     "small": {
       "word": "Small",
       "phoneme": "/smɔːl/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Compare/small.mp3",
       "sentence": "An elephant is big a mouse is small",
-      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/an%20elephant%20is%20big%20a%20mouse%20is%20small.mp3"
+      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/an%20elephant%20is%20big%20a%20mouse%20is%20small.mp3",
+      "image_url": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f401.svg"
     },
     "tall": {
       "word": "Tall",
       "phoneme": "/tɔːl/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Compare/tall.mp3",
       "sentence": "Peter is one hundred and forty cm victor is one hundred and thirty-five cm who is taller",
-      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Question/peter%20is%20140%20cm%20victor%20is%20135%20cm%20who%20is%20taller.mp3"
+      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Question/peter%20is%20140%20cm%20victor%20is%20135%20cm%20who%20is%20taller.mp3",
+      "image_url": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f992.svg"
     }
   },
   "Measure": {
@@ -77,49 +87,56 @@
       "phoneme": "/deɪ/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Measure/day.mp3",
       "sentence": "There are twenty four hours in a day",
-      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/there%20are%20twenty%20four%20hours%20in%20a%20day.mp3"
+      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/there%20are%20twenty%20four%20hours%20in%20a%20day.mp3",
+      "image_url": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/2600.svg"
     },
     "hour": {
       "word": "Hour",
       "phoneme": "/ˈaʊə(r)/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Measure/hour.mp3",
       "sentence": "How many minutes are in one hour",
-      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Question/how%20many%20minutes%20are%20in%20one%20hour.mp3"
+      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Question/how%20many%20minutes%20are%20in%20one%20hour.mp3",
+      "image_url": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f550.svg"
     },
     "minute": {
       "word": "Minute",
       "phoneme": "/ˈmɪnɪt/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Measure/minute.mp3",
       "sentence": "There are sixty seconds in one minute",
-      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/there%20are%20sixty%20seconds%20in%20one%20minute.mp3"
+      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/there%20are%20sixty%20seconds%20in%20one%20minute.mp3",
+      "image_url": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/23f1.svg"
     },
     "month": {
       "word": "Month",
       "phoneme": "/mʌnθ/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Measure/month.mp3",
       "sentence": "There are twelve months in a year",
-      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/there%20are%20twelve%20months%20in%20a%20year.mp3"
+      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/there%20are%20twelve%20months%20in%20a%20year.mp3",
+      "image_url": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f4c5.svg"
     },
     "second": {
       "word": "Second",
       "phoneme": "/ˈsekənd/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Measure/second.mp3",
       "sentence": "There are sixty seconds in one minute",
-      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/there%20are%20sixty%20seconds%20in%20one%20minute.mp3"
+      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/there%20are%20sixty%20seconds%20in%20one%20minute.mp3",
+      "image_url": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/23f3.svg"
     },
     "week": {
       "word": "Week",
       "phoneme": "/wiːk/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Measure/week.mp3",
       "sentence": "There are seven days in a week",
-      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/there%20are%20seven%20days%20in%20a%20week.mp3"
+      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/there%20are%20seven%20days%20in%20a%20week.mp3",
+      "image_url": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f5d3.svg"
     },
     "year": {
       "word": "Year",
       "phoneme": "/jɪə(r)/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Measure/year.mp3",
       "sentence": "There are twelve months in a year",
-      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/there%20are%20twelve%20months%20in%20a%20year.mp3"
+      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/there%20are%20twelve%20months%20in%20a%20year.mp3",
+      "image_url": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f30d.svg"
     }
   },
   "Number": {
@@ -128,280 +145,320 @@
       "phoneme": "/wʌn/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Number/one.mp3",
       "sentence": "One plus one equals two",
-      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/one%20plus%20one%20equals%20two.mp3"
+      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/one%20plus%20one%20equals%20two.mp3",
+      "image_url": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/31-20e3.svg"
     },
     "two": {
       "word": "Two",
       "phoneme": "/tuː/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Number/two.mp3",
       "sentence": "One plus one equals two",
-      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/one%20plus%20one%20equals%20two.mp3"
+      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/one%20plus%20one%20equals%20two.mp3",
+      "image_url": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/32-20e3.svg"
     },
     "three": {
       "word": "Three",
       "phoneme": "/θriː/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Number/three.mp3",
       "sentence": "The sum of three and four is seven",
-      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/the%20sum%20of%20three%20and%20four%20is%20seven.mp3"
+      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/the%20sum%20of%20three%20and%20four%20is%20seven.mp3",
+      "image_url": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/33-20e3.svg"
     },
     "four": {
       "word": "Four",
       "phoneme": "/fɔː(r)/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Number/four.mp3",
       "sentence": "The sum of three and four is seven",
-      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/the%20sum%20of%20three%20and%20four%20is%20seven.mp3"
+      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/the%20sum%20of%20three%20and%20four%20is%20seven.mp3",
+      "image_url": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/34-20e3.svg"
     },
     "five": {
       "word": "Five",
       "phoneme": "/faɪv/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Number/five.mp3",
       "sentence": "Five plus five equals ten",
-      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/five%20plus%20five%20equals%20ten.mp3"
+      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/five%20plus%20five%20equals%20ten.mp3",
+      "image_url": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/35-20e3.svg"
     },
     "six": {
       "word": "Six",
       "phoneme": "/sɪks/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Number/six.mp3",
       "sentence": "Two four and six are even numbers",
-      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/two%20four%20and%20six%20are%20even%20numbers.mp3"
+      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/two%20four%20and%20six%20are%20even%20numbers.mp3",
+      "image_url": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/36-20e3.svg"
     },
     "seven": {
       "word": "Seven",
       "phoneme": "/ˈsevn/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Number/seven.mp3",
       "sentence": "Ten minus three equals seven",
-      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/ten%20minus%20three%20equals%20seven.mp3"
+      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/ten%20minus%20three%20equals%20seven.mp3",
+      "image_url": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/37-20e3.svg"
     },
     "eight": {
       "word": "Eight",
       "phoneme": "/eɪt/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Number/eight.mp3",
       "sentence": null,
-      "sentence_audio": null
+      "sentence_audio": null,
+      "image_url": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/38-20e3.svg"
     },
     "nine": {
       "word": "Nine",
       "phoneme": "/naɪn/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Number/nine.mp3",
       "sentence": "Nine is before ten",
-      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/nine%20is%20before%20ten.mp3"
+      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/nine%20is%20before%20ten.mp3",
+      "image_url": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/39-20e3.svg"
     },
     "ten": {
       "word": "Ten",
       "phoneme": "/ten/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Number/ten.mp3",
       "sentence": "Let’s count from one to ten",
-      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/let’s%20count%20from%20one%20to%20ten.mp3"
+      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/let’s%20count%20from%20one%20to%20ten.mp3",
+      "image_url": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f51f.svg"
     },
     "eleven": {
       "word": "Eleven",
       "phoneme": "/ɪˈlevn/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Number/eleven.mp3",
       "sentence": "Twelve is after eleven",
-      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/twelve%20is%20after%20eleven.mp3"
+      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/twelve%20is%20after%20eleven.mp3",
+      "image_url": "https://api.iconify.design/mdi/numeric-11-box.svg?color=%232563eb"
     },
     "twelve": {
       "word": "Twelve",
       "phoneme": "/twelv/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Number/twelve.mp3",
       "sentence": "Twelve is after eleven",
-      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/twelve%20is%20after%20eleven.mp3"
+      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/twelve%20is%20after%20eleven.mp3",
+      "image_url": "https://api.iconify.design/mdi/numeric-12-box.svg?color=%232563eb"
     },
     "thirteen": {
       "word": "Thirteen",
       "phoneme": "/ˌθɜːˈtiːn/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Number/thirteen.mp3",
       "sentence": null,
-      "sentence_audio": null
+      "sentence_audio": null,
+      "image_url": "https://api.iconify.design/mdi/numeric-13-box.svg?color=%232563eb"
     },
     "fourteen": {
       "word": "Fourteen",
       "phoneme": "/ˌfɔːˈtiːn/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Number/fourteen.mp3",
       "sentence": null,
-      "sentence_audio": null
+      "sentence_audio": null,
+      "image_url": "https://api.iconify.design/mdi/numeric-14-box.svg?color=%232563eb"
     },
     "fifteen": {
       "word": "Fifteen",
       "phoneme": "/ˌfɪfˈtiːn/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Number/fifteen.mp3",
       "sentence": "Fifteen is an odd number",
-      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/fifteen%20is%20an%20odd%20number.mp3"
+      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/fifteen%20is%20an%20odd%20number.mp3",
+      "image_url": "https://api.iconify.design/mdi/numeric-15-box.svg?color=%232563eb"
     },
     "sixteen": {
       "word": "Sixteen",
       "phoneme": "/ˌsɪksˈtiːn/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Number/sixteen.mp3",
       "sentence": null,
-      "sentence_audio": null
+      "sentence_audio": null,
+      "image_url": "https://api.iconify.design/mdi/numeric-16-box.svg?color=%232563eb"
     },
     "seventeen": {
       "word": "Seventeen",
       "phoneme": "/ˌsevnˈtiːn/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Number/seventeen.mp3",
       "sentence": null,
-      "sentence_audio": null
+      "sentence_audio": null,
+      "image_url": "https://api.iconify.design/mdi/numeric-17-box.svg?color=%232563eb"
     },
     "eighteen": {
       "word": "Eighteen",
       "phoneme": "/ˌeɪˈtiːn/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Number/eighteen.mp3",
       "sentence": null,
-      "sentence_audio": null
+      "sentence_audio": null,
+      "image_url": "https://api.iconify.design/mdi/numeric-18-box.svg?color=%232563eb"
     },
     "nineteen": {
       "word": "Nineteen",
       "phoneme": "/ˌnaɪnˈtiːn/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Number/nineteen.mp3",
       "sentence": null,
-      "sentence_audio": null
+      "sentence_audio": null,
+      "image_url": "https://api.iconify.design/mdi/numeric-19-box.svg?color=%232563eb"
     },
     "twenty": {
       "word": "Twenty",
       "phoneme": "/ˈtwenti/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Number/twenty.mp3",
       "sentence": "Twenty is more than fifteen",
-      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/twenty%20is%20more%20than%20fifteen.mp3"
+      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/twenty%20is%20more%20than%20fifteen.mp3",
+      "image_url": "https://api.iconify.design/mdi/numeric-20-box.svg?color=%232563eb"
     },
     "twenty one": {
       "word": "Twenty one",
       "phoneme": "/ˈtwenti wʌn/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Number/twenty%20one.mp3",
       "sentence": null,
-      "sentence_audio": null
+      "sentence_audio": null,
+      "image_url": "https://api.iconify.design/mdi/numeric-21-box.svg?color=%23059669"
     },
     "twenty two": {
       "word": "Twenty two",
       "phoneme": "/ˈtwenti tuː/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Number/twenty%20two.mp3",
       "sentence": null,
-      "sentence_audio": null
+      "sentence_audio": null,
+      "image_url": "https://api.iconify.design/mdi/numeric-22-box.svg?color=%23059669"
     },
     "twenty three": {
       "word": "Twenty three",
       "phoneme": "/ˈtwenti θriː/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Number/twenty%20three.mp3",
       "sentence": null,
-      "sentence_audio": null
+      "sentence_audio": null,
+      "image_url": "https://api.iconify.design/mdi/numeric-23-box.svg?color=%23059669"
     },
     "twenty-four": {
       "word": "Twenty-four",
       "phoneme": "/ˈtwenti fɔː(r)/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Number/twenty-four.mp3",
       "sentence": "There are twenty four hours in a day",
-      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/there%20are%20twenty%20four%20hours%20in%20a%20day.mp3"
+      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/there%20are%20twenty%20four%20hours%20in%20a%20day.mp3",
+      "image_url": "https://api.iconify.design/mdi/numeric-24-box.svg?color=%23059669"
     },
     "twenty-five": {
       "word": "Twenty-five",
       "phoneme": "/ˈtwenti faɪv/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Number/twenty-five.mp3",
       "sentence": null,
-      "sentence_audio": null
+      "sentence_audio": null,
+      "image_url": "https://api.iconify.design/mdi/numeric-25-box.svg?color=%23059669"
     },
     "twenty-six": {
       "word": "Twenty-six",
       "phoneme": "/ˈtwenti sɪks/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Number/twenty-six.mp3",
       "sentence": null,
-      "sentence_audio": null
+      "sentence_audio": null,
+      "image_url": "https://api.iconify.design/mdi/numeric-26-box.svg?color=%23059669"
     },
     "twenty-seven": {
       "word": "Twenty-seven",
       "phoneme": "/ˈtwenti ˈsevn/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Number/twenty-seven.mp3",
       "sentence": null,
-      "sentence_audio": null
+      "sentence_audio": null,
+      "image_url": "https://api.iconify.design/mdi/numeric-27-box.svg?color=%23059669"
     },
     "twenty-eight": {
       "word": "Twenty-eight",
       "phoneme": "/ˈtwenti eɪt/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Number/twenty-eight.mp3",
       "sentence": null,
-      "sentence_audio": null
+      "sentence_audio": null,
+      "image_url": "https://api.iconify.design/mdi/numeric-28-box.svg?color=%23059669"
     },
     "twenty-nine": {
       "word": "Twenty-nine",
       "phoneme": "/ˈtwenti naɪn/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Number/twenty-nine.mp3",
       "sentence": null,
-      "sentence_audio": null
+      "sentence_audio": null,
+      "image_url": "https://api.iconify.design/mdi/numeric-29-box.svg?color=%23059669"
     },
     "thirty": {
       "word": "Thirty",
       "phoneme": "/ˈθɜːti/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Number/thirty.mp3",
       "sentence": "The number thirty has three tens",
-      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/the%20number%20thirty%20has%20three%20tens.mp3"
+      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/the%20number%20thirty%20has%20three%20tens.mp3",
+      "image_url": "https://api.iconify.design/mdi/numeric-30-box.svg?color=%23d97706"
     },
     "forty": {
       "word": "Forty",
       "phoneme": "/ˈfɔːti/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Number/forty.mp3",
       "sentence": "How many tens does forty have",
-      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Question/how%20many%20tens%20does%20forty%20have.mp3"
+      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Question/how%20many%20tens%20does%20forty%20have.mp3",
+      "image_url": "https://api.iconify.design/mdi/numeric-40-box.svg?color=%23d97706"
     },
     "fifty": {
       "word": "Fifty",
       "phoneme": "/ˈfɪfti/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Number/fifty.mp3",
       "sentence": null,
-      "sentence_audio": null
+      "sentence_audio": null,
+      "image_url": "https://api.iconify.design/mdi/numeric-50-box.svg?color=%23d97706"
     },
     "sixty": {
       "word": "Sixty",
       "phoneme": "/ˈsɪksti/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Number/sixty.mp3",
       "sentence": "There are sixty seconds in one minute",
-      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/there%20are%20sixty%20seconds%20in%20one%20minute.mp3"
+      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/there%20are%20sixty%20seconds%20in%20one%20minute.mp3",
+      "image_url": "https://api.iconify.design/mdi/numeric-60-box.svg?color=%23d97706"
     },
     "seventy": {
       "word": "Seventy",
       "phoneme": "/ˈsevnti/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Number/seventy.mp3",
       "sentence": null,
-      "sentence_audio": null
+      "sentence_audio": null,
+      "image_url": "https://api.iconify.design/mdi/numeric-70-box.svg?color=%23d97706"
     },
     "eighty": {
       "word": "Eighty",
       "phoneme": "/ˈeɪti/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Number/eighty.mp3",
       "sentence": null,
-      "sentence_audio": null
+      "sentence_audio": null,
+      "image_url": "https://api.iconify.design/mdi/numeric-80-box.svg?color=%23d97706"
     },
     "ninety": {
       "word": "Ninety",
       "phoneme": "/ˈnaɪnti/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Number/ninety.mp3",
       "sentence": null,
-      "sentence_audio": null
+      "sentence_audio": null,
+      "image_url": "https://api.iconify.design/mdi/numeric-90-box.svg?color=%23d97706"
     },
     "one hundred": {
       "word": "One hundred",
       "phoneme": "/wʌn ˈhʌndrəd/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Number/one%20hundred.mp3",
       "sentence": "How many digits does one hundred have",
-      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Question/how%20many%20digits%20does%20one%20hundred%20have.mp3"
+      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Question/how%20many%20digits%20does%20one%20hundred%20have.mp3",
+      "image_url": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f4af.svg"
     },
     "one hundred and one": {
       "word": "One hundred and one",
       "phoneme": "/wʌn ˈhʌndrəd ənd wʌn/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Number/one%20hundred%20and%20one.mp3",
       "sentence": null,
-      "sentence_audio": null
+      "sentence_audio": null,
+      "image_url": "https://api.iconify.design/mdi/numeric-101-box.svg?color=%237c3aed"
     },
     "one hundred and two": {
       "word": "One hundred and two",
       "phoneme": "/wʌn ˈhʌndrəd ənd tuː/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Number/one%20hundred%20and%20two.mp3",
       "sentence": null,
-      "sentence_audio": null
+      "sentence_audio": null,
+      "image_url": "https://api.iconify.design/mdi/numeric-102-box.svg?color=%237c3aed"
     },
     "one hundred and ten": {
       "word": "One hundred and ten",
       "phoneme": "/wʌn ˈhʌndrəd ənd ten/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Number/one%20hundred%20and%20ten.mp3",
       "sentence": null,
-      "sentence_audio": null
+      "sentence_audio": null,
+      "image_url": "https://api.iconify.design/mdi/numeric-110-box.svg?color=%237c3aed"
     }
   },
   "Shape": {
@@ -410,105 +467,120 @@
       "phoneme": "/əˈbʌv/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Shape/above.mp3",
       "sentence": "The lamp is above the table",
-      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/the%20lamp%20is%20above%20the%20table.mp3"
+      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/the%20lamp%20is%20above%20the%20table.mp3",
+      "image_url": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/2b06.svg"
     },
     "below": {
       "word": "Below",
       "phoneme": "/bɪˈləʊ/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Shape/below.mp3",
       "sentence": null,
-      "sentence_audio": null
+      "sentence_audio": null,
+      "image_url": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/2b07.svg"
     },
     "between": {
       "word": "Between",
       "phoneme": "/bɪˈtwiːn/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Shape/between.mp3",
       "sentence": "Ten is between nine and eleven",
-      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/ten%20is%20between%20nine%20and%20eleven.mp3"
+      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/ten%20is%20between%20nine%20and%20eleven.mp3",
+      "image_url": "https://api.iconify.design/tabler/arrows-horizontal.svg?color=%232563eb"
     },
     "circle": {
       "word": "Circle",
       "phoneme": "/ˈsɜːkl/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Shape/circle.mp3",
       "sentence": "A clock face is a circle",
-      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/a%20clock%20face%20is%20a%20circle.mp3"
+      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/a%20clock%20face%20is%20a%20circle.mp3",
+      "image_url": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f534.svg"
     },
     "corner": {
       "word": "Corner",
       "phoneme": "/ˈkɔːnə(r)/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Shape/corner.mp3",
       "sentence": "A rectangle has four corners and four sides",
-      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/a%20rectangle%20has%20four%20corners%20and%20four%20sides.mp3"
+      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/a%20rectangle%20has%20four%20corners%20and%20four%20sides.mp3",
+      "image_url": "https://api.iconify.design/tabler/angle.svg?color=%23e11d48"
     },
     "height": {
       "word": "Height",
       "phoneme": "/haɪt/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Shape/height.mp3",
       "sentence": null,
-      "sentence_audio": null
+      "sentence_audio": null,
+      "image_url": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/2195.svg"
     },
     "left": {
       "word": "Left",
       "phoneme": "/left/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Shape/left.mp3",
       "sentence": null,
-      "sentence_audio": null
+      "sentence_audio": null,
+      "image_url": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/2b05.svg"
     },
     "length": {
       "word": "Length",
       "phoneme": "/leŋθ/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Shape/length.mp3",
       "sentence": null,
-      "sentence_audio": null
+      "sentence_audio": null,
+      "image_url": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/2194.svg"
     },
     "rectangle": {
       "word": "Rectangle",
       "phoneme": "/ˈrektæŋɡl/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Shape/rectangle.mp3",
       "sentence": "A rectangle has four corners and four sides",
-      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/a%20rectangle%20has%20four%20corners%20and%20four%20sides.mp3"
+      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/a%20rectangle%20has%20four%20corners%20and%20four%20sides.mp3",
+      "image_url": "https://api.iconify.design/mdi/rectangle.svg?color=%232563eb"
     },
     "right": {
       "word": "Right",
       "phoneme": "/raɪt/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Shape/right.mp3",
       "sentence": null,
-      "sentence_audio": null
+      "sentence_audio": null,
+      "image_url": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/27a1.svg"
     },
     "side": {
       "word": "Side",
       "phoneme": "/saɪd/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Shape/side.mp3",
       "sentence": "A square has four equal sides",
-      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/a%20square%20has%20four%20equal%20sides.mp3"
+      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/a%20square%20has%20four%20equal%20sides.mp3",
+      "image_url": "https://api.iconify.design/tabler/border-left.svg?color=%23e11d48"
     },
     "square": {
       "word": "Square",
       "phoneme": "/skweə(r)/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Shape/square.mp3",
       "sentence": "A square has four equal sides",
-      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/a%20square%20has%20four%20equal%20sides.mp3"
+      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/a%20square%20has%20four%20equal%20sides.mp3",
+      "image_url": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f7e6.svg"
     },
     "star": {
       "word": "Star",
       "phoneme": "/stɑː(r)/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Shape/star.mp3",
       "sentence": "Count the stars",
-      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/count%20the%20stars.mp3"
+      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/count%20the%20stars.mp3",
+      "image_url": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/2b50.svg"
     },
     "triangle": {
       "word": "Triangle",
       "phoneme": "/ˈtraɪæŋɡl/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Shape/triangle.mp3",
       "sentence": "A triangle has three sides and three corners",
-      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/a%20triangle%20has%20three%20sides%20and%20three%20corners.mp3"
+      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/a%20triangle%20has%20three%20sides%20and%20three%20corners.mp3",
+      "image_url": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f53a.svg"
     },
     "weight": {
       "word": "Weight",
       "phoneme": "/weɪt/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Shape/weight.mp3",
       "sentence": "The weight of this watermelon is three kg",
-      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/the%20weight%20of%20this%20watermelon%20is%203%20kg.mp3"
+      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/the%20weight%20of%20this%20watermelon%20is%203%20kg.mp3",
+      "image_url": "https://api.iconify.design/fluent-emoji/weight-lifter.svg"
     }
   },
   "Vocabulary": {
@@ -517,112 +589,128 @@
       "phoneme": "/æd/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Vocabulary/add.mp3",
       "sentence": "If you add five to ten you get fifteen",
-      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/if%20you%20add%20five%20to%20ten%20you%20get%20fifteen.mp3"
+      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/if%20you%20add%20five%20to%20ten%20you%20get%20fifteen.mp3",
+      "image_url": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/2795.svg"
     },
     "count": {
       "word": "Count",
       "phoneme": "/kaʊnt/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Vocabulary/count.mp3",
       "sentence": "Let’s count from one to ten",
-      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/let’s%20count%20from%20one%20to%20ten.mp3"
+      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/let’s%20count%20from%20one%20to%20ten.mp3",
+      "image_url": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f9ee.svg"
     },
     "difference": {
       "word": "Difference",
       "phoneme": "/ˈdɪfrəns/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Vocabulary/difference.mp3",
       "sentence": "The difference between twenty and eight is twelve",
-      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/the%20difference%20between%2020%20and%208%20is%2012.mp3"
+      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/the%20difference%20between%2020%20and%208%20is%2012.mp3",
+      "image_url": "https://api.iconify.design/tabler/math-min.svg?color=%23e11d48"
     },
     "digit": {
       "word": "Digit",
       "phoneme": "/ˈdɪdʒɪt/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Vocabulary/digit.mp3",
       "sentence": "In twenty-four digit four is in the ones place",
-      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/in%2024%20digit%204%20is%20in%20the%20ones%20place.mp3"
+      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/in%2024%20digit%204%20is%20in%20the%20ones%20place.mp3",
+      "image_url": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f522.svg"
     },
     "even": {
       "word": "Even",
       "phoneme": "/ˈiːvn/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Vocabulary/even.mp3",
       "sentence": "Two four and six are even numbers",
-      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/two%20four%20and%20six%20are%20even%20numbers.mp3"
+      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/two%20four%20and%20six%20are%20even%20numbers.mp3",
+      "image_url": "https://api.iconify.design/mdi/numeric-2-circle.svg?color=%232563eb"
     },
     "even number": {
       "word": "Even number",
       "phoneme": "/ˈiːvn ˈnʌmbə(r)/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Vocabulary/even%20number.mp3",
       "sentence": "Two four and six are even numbers",
-      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/two%20four%20and%20six%20are%20even%20numbers.mp3"
+      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/two%20four%20and%20six%20are%20even%20numbers.mp3",
+      "image_url": "https://api.iconify.design/mdi/numeric-4-circle.svg?color=%232563eb"
     },
     "minus": {
       "word": "Minus",
       "phoneme": "/ˈmaɪnəs/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Vocabulary/minus.mp3",
       "sentence": "Ten minus three equals seven",
-      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/ten%20minus%20three%20equals%20seven.mp3"
+      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/ten%20minus%20three%20equals%20seven.mp3",
+      "image_url": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/2796.svg"
     },
     "odd": {
       "word": "Odd",
       "phoneme": "/ɒd/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Vocabulary/odd.mp3",
       "sentence": "Fifteen is an odd number",
-      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/fifteen%20is%20an%20odd%20number.mp3"
+      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/fifteen%20is%20an%20odd%20number.mp3",
+      "image_url": "https://api.iconify.design/mdi/numeric-1-circle.svg?color=%23e11d48"
     },
     "odd number": {
       "word": "Odd number",
       "phoneme": "/ɒd ˈnʌmbə(r)/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Vocabulary/odd%20number.mp3",
       "sentence": "Fifteen is an odd number",
-      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/fifteen%20is%20an%20odd%20number.mp3"
+      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/fifteen%20is%20an%20odd%20number.mp3",
+      "image_url": "https://api.iconify.design/mdi/numeric-3-circle.svg?color=%23e11d48"
     },
     "ones": {
       "word": "Ones",
       "phoneme": "/wʌnz/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Vocabulary/ones.mp3",
       "sentence": "In twenty-four digit four is in the ones place",
-      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/in%2024%20digit%204%20is%20in%20the%20ones%20place.mp3"
+      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/in%2024%20digit%204%20is%20in%20the%20ones%20place.mp3",
+      "image_url": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f9ca.svg"
     },
     "plus": {
       "word": "Plus",
       "phoneme": "/plʌs/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Vocabulary/plus.mp3",
       "sentence": "Five plus five equals ten",
-      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/five%20plus%20five%20equals%20ten.mp3"
+      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/five%20plus%20five%20equals%20ten.mp3",
+      "image_url": "https://api.iconify.design/fluent-emoji/plus.svg"
     },
     "sequence": {
       "word": "Sequence",
       "phoneme": "/ˈsiːkwəns/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Vocabulary/sequence.mp3",
       "sentence": "Find the missing number in the sequence",
-      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Question/find%20the%20missing%20number%20in%20the%20sequence.mp3"
+      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Question/find%20the%20missing%20number%20in%20the%20sequence.mp3",
+      "image_url": "https://api.iconify.design/tabler/list-numbers.svg?color=%232563eb"
     },
     "subtract": {
       "word": "Subtract",
       "phoneme": "/səbˈtrækt/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Vocabulary/subtract.mp3",
       "sentence": "Subtract four from nine to get five",
-      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/subtract%20four%20from%20nine%20to%20get%20five.mp3"
+      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/subtract%20four%20from%20nine%20to%20get%20five.mp3",
+      "image_url": "https://api.iconify.design/fluent-emoji/minus.svg"
     },
     "sum": {
       "word": "Sum",
       "phoneme": "/sʌm/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Vocabulary/sum.mp3",
       "sentence": "The sum of three and four is seven",
-      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/the%20sum%20of%20three%20and%20four%20is%20seven.mp3"
+      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/the%20sum%20of%20three%20and%20four%20is%20seven.mp3",
+      "image_url": "https://api.iconify.design/tabler/sum.svg?color=%2316a34a"
     },
     "tens": {
       "word": "Tens",
       "phoneme": "/tenz/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Vocabulary/tens.mp3",
       "sentence": "The number thirty has three tens",
-      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/the%20number%20thirty%20has%20three%20tens.mp3"
+      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Sentence/the%20number%20thirty%20has%20three%20tens.mp3",
+      "image_url": "https://api.iconify.design/tabler/stack-2.svg?color=%23d97706"
     },
     "total": {
       "word": "Total",
       "phoneme": "/ˈtəʊtl/",
       "word_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Vocabulary/total.mp3",
       "sentence": "What is the total of ten twenty and thirty",
-      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Question/what%20is%20the%20total%20of%2010%2020%20and%2030.mp3"
+      "sentence_audio": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Question/what%20is%20the%20total%20of%2010%2020%20and%2030.mp3",
+      "image_url": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f9fa.svg"
     }
   }
 }
