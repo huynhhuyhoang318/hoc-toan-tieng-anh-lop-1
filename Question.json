@@ -1,0 +1,261 @@
+[
+  {
+    "id": 1,
+    "question": "Circle the even number: 5, 11, 14, 23.",
+    "options": ["5", "11", "14", "23"],
+    "answer": "14",
+    "audio_url": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Question/circle%20the%20even%20number%205%2011%2014%2023.mp3"
+  },
+  {
+    "id": 2,
+    "question": "Circle the even number: 7, 13, 18, 21.",
+    "options": ["7", "13", "18", "21"],
+    "answer": "18",
+    "audio_url": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Question/circle%20the%20even%20number%207%20%2013%2018%2021.mp3"
+  },
+  {
+    "id": 3,
+    "question": "Complete: 10, 20, 30, ___ and 50.",
+    "options": ["Thirty", "Forty", "Fifty", "Sixty"],
+    "answer": "Forty",
+    "audio_url": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Question/complete%2010%2020%2030%20and%2050.mp3"
+  },
+  {
+    "id": 4,
+    "question": "Find the difference between 100 and 30.",
+    "options": ["Sixty", "Seventy", "Eighty", "Ninety"],
+    "answer": "Seventy",
+    "audio_url": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Question/find%20the%20difference%20between%20100%20and%2030.mp3"
+  },
+  {
+    "id": 5,
+    "question": "Find the missing number in the sequence: 2, 4, ___, 8, 10.",
+    "options": ["Five", "Six", "Seven", "Nine"],
+    "answer": "Six",
+    "audio_url": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Question/find%20the%20missing%20number%20in%20the%20sequence.mp3"
+  },
+  {
+    "id": 6,
+    "question": "How many corners does a circle have?",
+    "options": ["Zero", "One", "Three", "Four"],
+    "answer": "Zero",
+    "audio_url": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Question/how%20many%20corners%20does%20a%20circle%20have.mp3"
+  },
+  {
+    "id": 7,
+    "question": "How many days are in 3 weeks?",
+    "options": ["Seven", "Fourteen", "Twenty one", "Twenty-eight"],
+    "answer": "Twenty one",
+    "audio_url": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Question/how%20many%20days%20are%20in%203%20weeks.mp3"
+  },
+  {
+    "id": 8,
+    "question": "How many days are in two weeks?",
+    "options": ["Seven", "Twelve", "Fourteen", "Twenty"],
+    "answer": "Fourteen",
+    "audio_url": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Question/how%20many%20days%20are%20in%20two%20weeks.mp3"
+  },
+  {
+    "id": 9,
+    "question": "How many digits does one hundred have?",
+    "options": ["One", "Two", "Three", "Four"],
+    "answer": "Three",
+    "audio_url": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Question/how%20many%20digits%20does%20one%20hundred%20have.mp3"
+  },
+  {
+    "id": 10,
+    "question": "How many hours are in a day?",
+    "options": ["Twelve", "Twenty", "Twenty-four", "Sixty"],
+    "answer": "Twenty-four",
+    "audio_url": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Question/how%20many%20hours%20are%20in%20a%20day.mp3"
+  },
+  {
+    "id": 11,
+    "question": "How many hours are in two days?",
+    "options": ["Twenty-four", "Thirty-six", "Forty-eight", "Sixty"],
+    "answer": "Forty-eight",
+    "audio_url": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Question/how%20many%20hours%20are%20in%20two%20days.mp3"
+  },
+  {
+    "id": 12,
+    "question": "How many minutes are in one hour?",
+    "options": ["Twenty-four", "Thirty", "Sixty", "One hundred"],
+    "answer": "Sixty",
+    "audio_url": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Question/how%20many%20minutes%20are%20in%20one%20hour.mp3"
+  },
+  {
+    "id": 13,
+    "question": "How many months are in 2 years?",
+    "options": ["Twelve", "Twenty", "Twenty-four", "Thirty"],
+    "answer": "Twenty-four",
+    "audio_url": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Question/how%20many%20months%20are%20in%202%20years.mp3"
+  },
+  {
+    "id": 14,
+    "question": "How many ones are in 37?",
+    "options": ["Three", "Seven", "Thirty", "Seventy"],
+    "answer": "Seven",
+    "audio_url": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Question/how%20many%20ones%20are%20in%2037.mp3"
+  },
+  {
+    "id": 15,
+    "question": "How many seconds are in 2 minutes?",
+    "options": ["Sixty", "Ninety", "One hundred", "One hundred and twenty"],
+    "answer": "One hundred and twenty",
+    "audio_url": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Question/how%20many%20seconds%20are%20in%202%20minutes.mp3"
+  },
+  {
+    "id": 16,
+    "question": "How many seconds are in 5 minutes?",
+    "options": ["One hundred", "Two hundred", "Three hundred", "Five hundred"],
+    "answer": "Three hundred",
+    "audio_url": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Question/how%20many%20seconds%20are%20in%205%20minutes.mp3"
+  },
+  {
+    "id": 17,
+    "question": "How many tens does forty have?",
+    "options": ["Four", "Fourteen", "Forty", "Ten"],
+    "answer": "Four",
+    "audio_url": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Question/how%20many%20tens%20does%20forty%20have.mp3"
+  },
+  {
+    "id": 18,
+    "question": "In 24, digit 4 is in the ___ place.",
+    "options": ["Ones", "Tens", "Equal", "Total"],
+    "answer": "Ones",
+    "audio_url": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Question/in%2024%20digit%204%20is%20in%20the%20ones%20place.mp3"
+  },
+  {
+    "id": 19,
+    "question": "Peter is 140 cm, Victor is 135 cm. Who is taller?",
+    "options": ["Peter", "Victor", "Equal", "Small"],
+    "answer": "Peter",
+    "audio_url": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Question/peter%20is%20140%20cm%20victor%20is%20135%20cm%20who%20is%20taller.mp3"
+  },
+  {
+    "id": 20,
+    "question": "Rice weighs 10 kg, sugar weighs 2 kg. Which is heavier?",
+    "options": ["Rice", "Sugar", "Equal", "Light"],
+    "answer": "Rice",
+    "audio_url": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Question/rice%20weighs%2010%20kg%20sugar%20weighs%202%20kg%20which%20is%20heavier.mp3"
+  },
+  {
+    "id": 21,
+    "question": "Rope A is 15m, rope B is 9m. Which is shorter?",
+    "options": ["Rope A", "Rope B", "Equal", "Long"],
+    "answer": "Rope B",
+    "audio_url": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Question/rope%20A%20is%2015m%20rope%20B%20is%209m%20which%20is%20shorter.mp3"
+  },
+  {
+    "id": 22,
+    "question": "What is the largest one-digit even number?",
+    "options": ["Six", "Seven", "Eight", "Nine"],
+    "answer": "Eight",
+    "audio_url": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Question/what%20is%20the%20largest%20one%20digit%20even%20number.mp3"
+  },
+  {
+    "id": 23,
+    "question": "What is the largest one-digit odd number?",
+    "options": ["Seven", "Eight", "Nine", "Ten"],
+    "answer": "Nine",
+    "audio_url": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Question/what%20is%20the%20largest%20one%20digit%20odd%20number.mp3"
+  },
+  {
+    "id": 24,
+    "question": "What is the smallest even number?",
+    "options": ["Zero", "One", "Two", "Four"],
+    "answer": "Zero",
+    "audio_url": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Question/what%20is%20the%20smallest%20even%20number.mp3"
+  },
+  {
+    "id": 25,
+    "question": "What is the smallest odd number?",
+    "options": ["Zero", "One", "Two", "Three"],
+    "answer": "One",
+    "audio_url": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Question/what%20is%20the%20smallest%20odd%20number.mp3"
+  },
+  {
+    "id": 26,
+    "question": "What is the smallest two-digit odd number?",
+    "options": ["Ten", "Eleven", "Twelve", "Thirteen"],
+    "answer": "Eleven",
+    "audio_url": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Question/what%20is%20the%20smallest%20two%20digit%20odd%20number.mp3"
+  },
+  {
+    "id": 27,
+    "question": "What is the total of 10, 20 and 30?",
+    "options": ["Forty", "Fifty", "Sixty", "Seventy"],
+    "answer": "Sixty",
+    "audio_url": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Question/what%20is%20the%20total%20of%2010%2020%20and%2030.mp3"
+  },
+  {
+    "id": 28,
+    "question": "What number has 5 tens and 2 ones?",
+    "options": ["Twenty-five", "Fifty", "Fifty-two", "Seven"],
+    "answer": "Fifty-two",
+    "audio_url": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Question/what%20number%20has%205%20tens%20and%202%20ones.mp3"
+  },
+  {
+    "id": 29,
+    "question": "What number has 6 tens and 9 ones?",
+    "options": ["Sixty", "Sixty-nine", "Ninety-six", "Fifteen"],
+    "answer": "Sixty-nine",
+    "audio_url": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Question/what%20number%20has%206%20tens%20and%209%20ones.mp3"
+  },
+  {
+    "id": 30,
+    "question": "What number has 8 tens and 4 ones?",
+    "options": ["Forty-eight", "Eighty", "Eighty-four", "Twelve"],
+    "answer": "Eighty-four",
+    "audio_url": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Question/what%20number%20has%208%20tens%20and%204%20ones.mp3"
+  },
+  {
+    "id": 31,
+    "question": "What number is after 15?",
+    "options": ["Fourteen", "Sixteen", "Seventeen", "Eighteen"],
+    "answer": "Sixteen",
+    "audio_url": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Question/what%20number%20is%20after%2015.mp3"
+  },
+  {
+    "id": 32,
+    "question": "What number is after eleven?",
+    "options": ["Ten", "Twelve", "Thirteen", "Fourteen"],
+    "answer": "Twelve",
+    "audio_url": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Question/what%20number%20is%20after%20eleven.mp3"
+  },
+  {
+    "id": 33,
+    "question": "What number is before ten?",
+    "options": ["Eight", "Nine", "Eleven", "Twelve"],
+    "answer": "Nine",
+    "audio_url": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Question/what%20number%20is%20before%20ten.mp3"
+  },
+  {
+    "id": 34,
+    "question": "What number is between 24 and 26?",
+    "options": ["Twenty-four", "Twenty-five", "Twenty-six", "Twenty-seven"],
+    "answer": "Twenty-five",
+    "audio_url": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Question/what%20number%20is%20between%2024%20and%2026.mp3"
+  },
+  {
+    "id": 35,
+    "question": "What number is between 37 and 39?",
+    "options": ["Thirty-six", "Thirty-seven", "Thirty-eight", "Thirty-nine"],
+    "answer": "Thirty-eight",
+    "audio_url": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Question/what%20number%20is%20between%2037%20and%2039.mp3"
+  },
+  {
+    "id": 36,
+    "question": "What number is between 68 and 70?",
+    "options": ["Sixty-seven", "Sixty-eight", "Sixty-nine", "Seventy"],
+    "answer": "Sixty-nine",
+    "audio_url": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Question/what%20number%20is%20between%2068%20and%2070.mp3"
+  },
+  {
+    "id": 37,
+    "question": "Which is less than 10: 8, 12 or 15?",
+    "options": ["Eight", "Ten", "Twelve", "Fifteen"],
+    "answer": "Eight",
+    "audio_url": "https://raw.githubusercontent.com/huynhhuyhoang318/hoc-toan-tieng-anh-lop-1/main/Question/which%20is%20less%20than%2010%20%208%2012%20or%2015.mp3"
+  }
+]
